@@ -13,9 +13,9 @@ Adaptive AIX is an AI-native company that turns validated market problems into o
 
 Most companies still treat AI as a feature or a project. Adaptive AIX treats it as infrastructure. One system, two engines, and a white-label layer:
 
-- **Internal engine** — we build our own AI-powered businesses, designed for reuse.
+- **Internal engine** — we build and run our own AI-powered businesses, designed for reuse.
 - **Client engine** — we apply the same system to selected companies and founders.
-- **White-label layer** — proven internal products offered as ready capabilities. A product qualifies only when it has real revenue, can be reused without breaking, is documented, and has a named owner for support. White-label is earned, never automatic.
+- **White-label layer** — proven internal products offered to other companies as ready capabilities. A product qualifies only when it has real revenue, can be reused without breaking, is documented, and has a named owner for support. White-label is earned, never automatic.
 
 No stage is skipped. Evidence is required before progress.
 
@@ -24,7 +24,8 @@ No stage is skipped. Evidence is required before progress.
 - [Waves and Wires](https://adaptiveaix.com/waves-and-wires) — the executive summary
 - [Operating System](https://adaptiveaix.com/operating-system) — how Adaptive AIX works, in 20 points
 - [Portfolio](https://adaptiveaix.com/portfolio) — current products and selected engagements, each with one stated stage
-- [For Partners](https://adaptiveaix.com/for-partners) — how companies, investors, and programs work with Adaptive AIX
+- [For Partners](https://adaptiveaix.com/for-partners) — how companies, founders, investors, and startup programs work with Adaptive AIX
+- [About](https://adaptiveaix.com/about) — vision, mission, purpose, and principles
 - [Team](https://adaptiveaix.com/team) — the three founders and two leads who run Adaptive AIX
 - [Start a conversation](https://adaptiveaix.com/contact)
 
